@@ -13,3 +13,5 @@ Disallow: /start
 Disallow: /reset
 Disallow: /join
 Disallow: /__screens
+
+Sitemap: https://shakhrukhb.github.io/sitemap.xml

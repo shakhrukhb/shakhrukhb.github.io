@@ -14,7 +14,7 @@ Sarlavha:
 Nima izlayapsiz?
 
 Ostki matn:
-Vizit — Oʻzbekistondagi bizneslar, mutaxassislar va ish beruvchilarni mijozlar hamda hamkorlar bilan bogʻlovchi eng qulay platforma.
+Oʻzbekiston boʻylab biznes, mutaxassis, ish va hamkor toping.
 
 Qidiruv maydoni:
 Chilonzorda hozir ochiq kafe…
@@ -26,24 +26,20 @@ Chilonzorda hozir ochiq kafe…
 --------------------------------------------------------------------
 
 01. Bizneslar
-
-Kafelar, sartaroshxonalar, klinikalar — kerakli biznesni toping, xizmatlar bilan tanishing va bir bosishda bogʻlaning.
-Pastki qator: 59 ta biznes
+59 ta biznes
 
 02. Mutaxassislar
-
-Xonandalar, blogerlar, boshlovchilar, fotograflar — portfolioni koʻring, narxlar bilan tanishing hamda bevosita bogʻlaning.
-Pastki qator: 21 ta mutaxassis
+21 ta mutaxassis
 
 03. Ish oʻrinlari
-
-Siz izlagan ish oʻrinlari bir joyda. Rezyumeni bir marta yarating va shaxsiy havolangizni istalgan ish beruvchiga yuboring.
-Pastki qator: 12 ta vakansiya
+12 ta vakansiya
 
 04. Hamkorlar
+Hamkor topish
 
-Biznesingiz uchun ishonchli yetkazib beruvchilar, distribyutorlar va hamkorlarni toping, soʻrov yuboring va hamkorlikni boshlang.
-Pastki qator: Hamkor topish
+Doim yangilanib turadigan raqamli vizitka
+Yangi raqamingiz vizitkangizni saqlaganlarga avtomatik yetib boradi.
+Tugma: [ Bepul vizitka yaratish ]
 
 --------------------------------------------------------------------
 
