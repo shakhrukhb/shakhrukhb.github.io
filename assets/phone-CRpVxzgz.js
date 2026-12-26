@@ -1,0 +1,1 @@
+function e(e){let t=e.replace(/\D/g,``),n=t.length===12&&t.startsWith(`998`)?t.slice(3):t.length===9?t:null;return n?`+998 ${n.slice(0,2)} ${n.slice(2,5)} ${n.slice(5,7)} ${n.slice(7)}`:e}export{e as t};

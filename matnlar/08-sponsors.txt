@@ -1,0 +1,108 @@
+VIZIT — HOMIYLAR (SPONSORS) SAHIFASI: HOZIRGI MATNLAR (oʻzbekcha)
+
+Manba: https://shakhrukhb.github.io/uz/places/tashkent/ranking
+
+====================================================================
+
+--------------------------------------------------------------------
+
+1. HERO (MUQOVA)
+
+--------------------------------------------------------------------
+
+Yoʻl: Katalog › Homiylar
+
+Sarlavha (oy tanlanganda):
+Bu oy Vizit’ga kimlar homiylik qilgan
+
+Sarlavha ("Butun davr" tanlanganda):
+Vizit ishga tushganidan beri kimlar homiylik qilgan
+
+Ostki matn:
+Toshkentdagi top-100 · bu yerdagi oʻrinlar tavsiya sifatida berilmaydi
+
+Boshqaruv paneli (rasm ustida):
+- Hudud tanlagichi: Toshkent (variantlar: Toshkent, Nukus, Samarqand, Buxoro)
+- Davr tanlagichi: 2026-yil oktabr · Butun davr
+- Turi: Hammasi · Bizneslar · Mutaxassislar
+- Qidiruv maydoni: "Homiylarni qidirish"
+
+--------------------------------------------------------------------
+
+2. SHOHSUPA (TOP-3)
+
+--------------------------------------------------------------------
+
+- 1-oʻrin: Savdo Market — Marketpleys · Toshkent — 84 000 000 soʻm — 12 400 bosish · 3 120 tashrif
+- 2-oʻrin: Tong Bank — Bank xizmatlari · Yunusobod — 61 500 000 soʻm — 8 940 bosish · 2 015 tashrif
+- 3-oʻrin: Tez Yuk — Logistika · Sergeli — 38 200 000 soʻm — 6 205 bosish · 1 480 tashrif
+
+--------------------------------------------------------------------
+
+3. REYTING JADVALI (4–10-OʻRINLAR)
+
+--------------------------------------------------------------------
+
+- 4. Cafe Zamin — Kofe · Chilonzor — 4 760 bosish · 1 120 tashrif — 22 000 000 soʻm, bu oy
+- 5. Nodira Karimova (Mutaxassis) — Xonanda · Toshkent, Samarqand — 4 210 bosish · 980 tashrif — 18 900 000 soʻm, bu oy
+- 6. Choyxona No.1 — Choyxona · Chilonzor — 3 890 bosish · 902 tashrif — 17 400 000 soʻm, bu oy
+- 7. Studio MChJ — Dizayn · Yunusobod — 2 640 bosish · 610 tashrif — 12 900 000 soʻm, bu oy
+- 8. Barbershop TIM — Sartaroshxona · Yunusobod — 2 180 bosish · 505 tashrif — 9 600 000 soʻm, bu oy
+- 9. Kamron Yusupov (Mutaxassis) — Boshlovchi · Toshkent viloyati — 1 930 bosish · 440 tashrif — 8 300 000 soʻm, bu oy
+- 10. Zamin Mebel — Mebel · Sergeli — 1 720 bosish · 388 tashrif — 7 250 000 soʻm, bu oy
+
+Summa ostidagi yozuv: oy uchun "soʻm, bu oy", butun davr uchun "soʻm, butun davrda"
+
+Pastdagi matn: 11–100-oʻrinlar keyingi sahifalarda. Yuztalikdan tashqaridagilar roʻyxatda koʻrsatilmaydi.
+Tugma: [ 11–20-oʻrinlar ]
+
+Boʻsh hudud (masalan, Samarqand): "Bu oy Samarqand hududida hali hech kim homiy boʻlmagan"
+
+--------------------------------------------------------------------
+
+4. YON KARTA: REYTING NIMA
+
+--------------------------------------------------------------------
+
+Sarlavha: Homiylik oʻrinlari — reklama asosidagi homiylar roʻyxati
+
+- Bizneslar va mutaxassislar ushbu roʻyxatdan joy olish uchun homiylik qiladi. Oʻrinlar ketma-ketligini faqat har bir ishtirokchining jami homiylik mablagʻlari belgilaydi.
+- Tarif rejangizdan qatʼi nazar, Homiylar reytingidagi oʻrningizni faqat homiylik mablagʻlari belgilaydi.
+- Bu yerda kim qaysi oʻrinda turishini Vizit hal qilmaydi — ishtirokchilar baho, masofa yoki xizmat sifatiga qarab saralanmaydi.
+- Oy tanlanganda oʻsha oydagi homiylik mablagʻlari koʻrsatiladi, “Butun davr”da esa barcha oylardagi homiylik mablagʻlari jamlab hisoblanadi.
+- Ikki teng summa hech qachon oʻrin almashmaydi: shu summaga birinchi boʻlib yetgan ishtirokchi yuqorida qoladi.
+
+Tugma: [ Oʻrin qanday sotib olinadi ]
+
+--------------------------------------------------------------------
+
+5. OʻRIN NARXI (TOʻQ TASMA)
+
+--------------------------------------------------------------------
+
+OʻRIN NARXI — KAMIDA: 200 000 soʻm
+bitta sahifa · bitta hudud · bir oy
+
+- Katalogdagi oʻz kartochkangizga «Homiylik» belgisi — oʻrningiz oʻzgarmaydi
+- Oylik jami summa boʻyicha saralanadi · teng summalar oʻrin almashmaydi
+- Jami summangiz ochiq Homiylar reytingida koʻrsatiladi — yoki faqat belgining oʻzini sotib oling
+
+Tugma: [ Oʻrin olish ]
+Havola: Yoki @vizitbot orqali
+
+--------------------------------------------------------------------
+
+6. CHEGARA: HOMIYLIK OʻRNI NIMANI BERMAYDI
+
+--------------------------------------------------------------------
+
+Ostki matn: Homiylik qilish sizni ushbu reytingda yuqoriga koʻtaradi va Katalogdagi oʻz kartochkangizga belgi qoʻyadi. Biroq mijozlar ishonchini belgilaydigan mezonlarga bu taʼsir qilmaydi.
+
+01. “Tasdiqlangan” belgisi
+U faqat Business yoki Pro tarifi bilan beriladi. Homiylik oʻrni bu belgini bermaydi.
+
+02. Bahoingiz va sharhlaringiz
+Sharhlarni faqat haqiqiy foydalanuvchilar qoldiradi. Ularni sotib olish, yashirish yoki tartibini oʻzgartirish imkonsiz.
+
+03. Katalogdagi asosiy oʻrningiz
+Uni masofa, toifa va ish vaqti belgilaydi. Homiy turgan oʻrnida «Homiylik» deb belgilanadi va hech kimni surmaydi.
